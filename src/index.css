@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/hanken-grotesk';
+
+@theme {
+  --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-fondo: #0a1222;
+  --color-panel: #0f1b30;
+  --color-alto: #172742;
+  --color-linea: #233756;
+  --color-borde: #48628a;
+  --color-tinta: #e8eef8;
+  --color-suave: #a5b6cf;
+  --color-tenue: #8198b8;
+  --color-turquesa: #2cc7b0;
+  --color-conciliado: #00a888;
+  --color-pendiente: #d28e05;
+  --color-diferencia: #e24d8b;
+  --color-duplicado: #338ced;
+  --color-alerta: #f0a9a9;
+}
+
+@layer base {
+  :root { color-scheme: dark; }
+  body { background: var(--color-fondo); color: var(--color-tinta); font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  button, select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-turquesa); outline-offset: 2px; }
+}
+
+@utility cifra { font-variant-numeric: tabular-nums; }
+
+@utility panel { background: var(--color-panel); border: 1px solid var(--color-linea); border-radius: 10px; }
+
+@utility boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 0 16px;
+  border-radius: 7px; border: 1px solid var(--color-borde); font-weight: 600; font-size: 14px; white-space: nowrap;
+  transition: background-color 120ms, border-color 120ms;
+  &:hover:not(:disabled) { background: var(--color-alto); }
+  &:disabled { opacity: 0.5; }
+}
+@utility boton-principal {
+  background: var(--color-turquesa); border-color: var(--color-turquesa); color: #04211d;
+  &:hover:not(:disabled) { background: #54d8c4; border-color: #54d8c4; }
+}
+@utility campo {
+  width: 100%; min-height: 40px; padding: 0 10px; border-radius: 7px; border: 1px solid var(--color-borde);
+  background: var(--color-fondo); color: var(--color-tinta); font-size: 14px;
+  &::placeholder { color: var(--color-tenue); }
+}
+
+/* Las marcas del cruce se dibujan de izquierda a derecha al abrir un análisis. */
+.barrido { animation: barrido 700ms cubic-bezier(0.3, 0.7, 0.2, 1) both; }
+@keyframes barrido { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

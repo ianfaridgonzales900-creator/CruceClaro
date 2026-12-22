@@ -1,0 +1,166 @@
+Código de pago,Fecha de venta,Cliente,Concepto,Importe
+PAG-1001,01/09/2026,Cliente 059,Pedido web,719.74
+PAG-1002,02/09/2026,Cliente 060,Venta en tienda,555.36
+PAG-1003,02/09/2026,Cliente 053,Venta mayorista,21.40
+PAG-1004,03/09/2026,Cliente 058,Servicio mensual,"6,100.11"
+PAG-1005,03/09/2026,Cliente 040,Suscripción,628.57
+PAG-1006,04/09/2026,Cliente 038,Servicio mensual,221.47
+PAG-1007,04/09/2026,Cliente 036,Pedido web,873.23
+PAG-1008,05/09/2026,Cliente 052,Servicio mensual,208.12
+PAG-1009,05/09/2026,Cliente 035,Servicio mensual,941.42
+PAG-1010,06/09/2026,Cliente 034,Pedido web,371.79
+PAG-1011,06/09/2026,Cliente 019,Venta mayorista,349.06
+PAG-1012,07/09/2026,Cliente 027,Pedido web,21.17
+PAG-1013,07/09/2026,Cliente 043,Venta en tienda,"7,752.87"
+PAG-1014,08/09/2026,Cliente 002,Venta mayorista,440.68
+PAG-1016,09/09/2026,Cliente 035,Pedido web,540.20
+PAG-1017,10/09/2026,Cliente 040,Servicio mensual,"5,459.71"
+PAG-1018,10/09/2026,Cliente 034,Suscripción,"5,813.22"
+PAG-1019,11/09/2026,Cliente 024,Servicio mensual,"7,691.88"
+PAG-1020,11/09/2026,Cliente 039,Servicio mensual,127.75
+PAG-1021,12/09/2026,Cliente 046,Servicio mensual,42.74
+PAG-1022,12/09/2026,Cliente 004,Suscripción,857.38
+PAG-1023,13/09/2026,Cliente 046,Pedido web,666.04
+PAG-1024,13/09/2026,Cliente 005,Venta en tienda,905.13
+PAG-1024,13/09/2026,Cliente 005,Venta en tienda,905.13
+PAG-1025,14/09/2026,Cliente 056,Servicio mensual,856.42
+PAG-1026,14/09/2026,Cliente 043,Venta en tienda,948.45
+PAG-1027,15/09/2026,Cliente 054,Pedido web,281.97
+PAG-1028,15/09/2026,Cliente 040,Venta mayorista,833.89
+PAG-1029,16/09/2026,Cliente 034,Servicio mensual,243.73
+PAG-1030,16/09/2026,Cliente 032,Venta en tienda,607.03
+PAG-1031,17/09/2026,Cliente 055,Venta mayorista,"1,758.78"
+PAG-1032,18/09/2026,Cliente 035,Venta en tienda,36.48
+PAG-1033,18/09/2026,Cliente 047,Venta mayorista,924.15
+PAG-1034,19/09/2026,Cliente 032,Suscripción,170.40
+PAG-1035,19/09/2026,Cliente 008,Servicio mensual,638.81
+PAG-1036,20/09/2026,Cliente 005,Suscripción,197.60
+PAG-1037,20/09/2026,Cliente 022,Servicio mensual,56.91
+PAG-1038,21/09/2026,Cliente 056,Pedido web,860.06
+PAG-1040,22/09/2026,Cliente 045,Servicio mensual,"1,953.11"
+PAG-1041,22/09/2026,Cliente 020,Pedido web,598.37
+PAG-1042,23/09/2026,Cliente 047,Venta en tienda,896.42
+PAG-1043,23/09/2026,Cliente 010,Venta en tienda,164.05
+PAG-1044,24/09/2026,Cliente 054,Servicio mensual,566.78
+PAG-1045,24/09/2026,Cliente 051,Servicio mensual,374.36
+PAG-1046,25/09/2026,Cliente 009,Venta mayorista,833.78
+PAG-1047,26/09/2026,Cliente 056,Venta mayorista,648.73
+PAG-1048,26/09/2026,Cliente 033,Venta en tienda,816.65
+PAG-1049,27/09/2026,Cliente 010,Pedido web,"2,972.79"
+PAG-1050,27/09/2026,Cliente 001,Venta mayorista,767.64
+PAG-1051,28/09/2026,Cliente 003,Servicio mensual,364.41
+PAG-1052,28/09/2026,Cliente 022,Pedido web,"5,939.91"
+PAG-1053,29/09/2026,Cliente 035,Venta mayorista,"4,888.85"
+PAG-1054,29/09/2026,Cliente 058,Suscripción,560.07
+PAG-1055,30/09/2026,Cliente 037,Pedido web,310.72
+PAG-1056,30/09/2026,Cliente 053,Venta en tienda,246.78
+PAG-1057,01/10/2026,Cliente 019,Pedido web,550.43
+PAG-1058,01/10/2026,Cliente 021,Suscripción,68.64
+PAG-1059,02/10/2026,Cliente 008,Venta mayorista,150.85
+PAG-1060,02/10/2026,Cliente 052,Servicio mensual,"7,554.40"
+PAG-1060,02/10/2026,Cliente 052,Servicio mensual,"7,554.40"
+PAG-1061,03/10/2026,Cliente 042,Venta mayorista,252.33
+PAG-1062,04/10/2026,Cliente 029,Servicio mensual,"2,562.08"
+PAG-1063,04/10/2026,Cliente 042,Pedido web,807.70
+PAG-1064,05/10/2026,Cliente 006,Venta en tienda,"8,824.20"
+PAG-1065,05/10/2026,Cliente 054,Suscripción,218.47
+PAG-1066,06/10/2026,Cliente 026,Suscripción,854.49
+PAG-1067,06/10/2026,Cliente 021,Servicio mensual,580.87
+PAG-1068,07/10/2026,Cliente 038,Pedido web,228.32
+PAG-1069,07/10/2026,Cliente 046,Pedido web,869.75
+PAG-1070,08/10/2026,Cliente 041,Pedido web,754.36
+PAG-1072,09/10/2026,Cliente 038,Suscripción,875.49
+PAG-1073,09/10/2026,Cliente 014,Venta en tienda,448.99
+PAG-1074,10/10/2026,Cliente 001,Servicio mensual,65.08
+PAG-1075,10/10/2026,Cliente 032,Servicio mensual,524.55
+PAG-1076,11/10/2026,Cliente 021,Pedido web,304.24
+PAG-1077,12/10/2026,Cliente 044,Venta mayorista,214.90
+PAG-1078,12/10/2026,Cliente 004,Servicio mensual,65.09
+PAG-1079,13/10/2026,Cliente 028,Venta en tienda,188.06
+PAG-1080,13/10/2026,Cliente 027,Venta en tienda,579.65
+PAG-1081,14/10/2026,Cliente 046,Venta mayorista,857.83
+PAG-1082,14/10/2026,Cliente 028,Servicio mensual,608.23
+PAG-1083,15/10/2026,Cliente 026,Servicio mensual,948.30
+PAG-1084,15/10/2026,Cliente 013,Venta mayorista,870.82
+PAG-1085,16/10/2026,Cliente 033,Venta mayorista,424.63
+PAG-1086,16/10/2026,Cliente 057,Suscripción,730.61
+PAG-1087,17/10/2026,Cliente 015,Servicio mensual,507.58
+PAG-1088,17/10/2026,Cliente 051,Venta en tienda,700.55
+PAG-1089,18/10/2026,Cliente 015,Pedido web,945.46
+PAG-1090,18/10/2026,Cliente 057,Suscripción,949.56
+PAG-1091,19/10/2026,Cliente 044,Pedido web,"8,691.06"
+PAG-1092,19/10/2026,Cliente 021,Venta en tienda,39.87
+PAG-1093,20/10/2026,Cliente 041,Venta mayorista,"6,919.07"
+PAG-1094,21/10/2026,Cliente 029,Venta en tienda,678.00
+PAG-1095,21/10/2026,Cliente 032,Venta en tienda,201.82
+PAG-1097,22/10/2026,Cliente 040,Venta mayorista,407.27
+PAG-1098,23/10/2026,Cliente 014,Suscripción,839.75
+PAG-1099,23/10/2026,Cliente 059,Pedido web,807.51
+PAG-1100,24/10/2026,Cliente 008,Venta en tienda,796.93
+PAG-1101,24/10/2026,Cliente 006,Venta mayorista,545.46
+PAG-1102,25/10/2026,Cliente 010,Venta en tienda,486.87
+PAG-1103,25/10/2026,Cliente 025,Venta mayorista,"4,011.45"
+PAG-1104,26/10/2026,Cliente 060,Suscripción,144.57
+PAG-1105,26/10/2026,Cliente 006,Suscripción,628.98
+PAG-1106,27/10/2026,Cliente 016,Pedido web,661.37
+PAG-1107,27/10/2026,Cliente 033,Venta mayorista,622.45
+PAG-1108,28/10/2026,Cliente 057,Venta en tienda,147.44
+PAG-1109,29/10/2026,Cliente 031,Pedido web,86.55
+PAG-1110,29/10/2026,Cliente 019,Pedido web,102.13
+PAG-1111,30/10/2026,Cliente 049,Suscripción,673.83
+PAG-1112,30/10/2026,Cliente 034,Venta mayorista,408.06
+PAG-1113,31/10/2026,Cliente 029,Servicio mensual,374.86
+PAG-1114,31/10/2026,Cliente 048,Pedido web,140.88
+PAG-1115,01/11/2026,Cliente 043,Venta mayorista,899.59
+PAG-1116,01/11/2026,Cliente 018,Venta mayorista,403.25
+PAG-1117,02/11/2026,Cliente 015,Venta en tienda,61.53
+PAG-1118,02/11/2026,Cliente 053,Suscripción,714.54
+PAG-1118,02/11/2026,Cliente 053,Suscripción,714.54
+PAG-1119,03/11/2026,Cliente 056,Servicio mensual,"1,805.15"
+PAG-1120,03/11/2026,Cliente 045,Pedido web,"4,675.00"
+PAG-1121,04/11/2026,Cliente 037,Servicio mensual,784.25
+PAG-1123,05/11/2026,Cliente 026,Venta en tienda,525.43
+PAG-1124,06/11/2026,Cliente 028,Pedido web,541.72
+PAG-1125,06/11/2026,Cliente 055,Venta mayorista,751.73
+PAG-1126,07/11/2026,Cliente 013,Venta en tienda,432.20
+PAG-1127,07/11/2026,Cliente 004,Venta mayorista,908.33
+PAG-1128,08/11/2026,Cliente 016,Pedido web,193.33
+PAG-1129,08/11/2026,Cliente 046,Servicio mensual,"4,968.24"
+PAG-1130,09/11/2026,Cliente 010,Venta en tienda,50.48
+PAG-1131,09/11/2026,Cliente 045,Servicio mensual,"8,063.36"
+PAG-1132,10/11/2026,Cliente 005,Venta en tienda,612.25
+PAG-1133,10/11/2026,Cliente 043,Servicio mensual,825.27
+PAG-1134,11/11/2026,Cliente 049,Servicio mensual,503.69
+PAG-1135,11/11/2026,Cliente 058,Servicio mensual,"3,632.96"
+PAG-1136,12/11/2026,Cliente 035,Servicio mensual,"5,687.64"
+PAG-1137,12/11/2026,Cliente 036,Servicio mensual,678.69
+PAG-1138,13/11/2026,Cliente 054,Venta mayorista,"6,561.13"
+PAG-1139,14/11/2026,Cliente 049,Suscripción,166.21
+PAG-1140,14/11/2026,Cliente 053,Pedido web,618.60
+PAG-1141,15/11/2026,Cliente 021,Venta mayorista,357.41
+PAG-1142,15/11/2026,Cliente 010,Servicio mensual,592.49
+PAG-1143,16/11/2026,Cliente 057,Venta mayorista,767.26
+PAG-1144,16/11/2026,Cliente 022,Pedido web,826.30
+PAG-1145,17/11/2026,Cliente 033,Venta mayorista,713.77
+PAG-1146,17/11/2026,Cliente 051,Pedido web,300.44
+PAG-1147,18/11/2026,Cliente 041,Venta mayorista,734.16
+PAG-1148,18/11/2026,Cliente 049,Venta en tienda,883.82
+PAG-1149,19/11/2026,Cliente 044,Venta en tienda,"3,861.34"
+PAG-1150,19/11/2026,Cliente 059,Servicio mensual,719.69
+PAG-1151,20/11/2026,Cliente 031,Servicio mensual,557.09
+PAG-1152,20/11/2026,Cliente 056,Pedido web,"6,362.84"
+PAG-1153,21/11/2026,Cliente 027,Suscripción,761.29
+PAG-1154,22/11/2026,Cliente 015,Venta mayorista,849.19
+PAG-1155,22/11/2026,Cliente 029,Venta en tienda,558.07
+PAG-1156,23/11/2026,Cliente 054,Pedido web,847.36
+PAG-1157,23/11/2026,Cliente 018,Servicio mensual,163.25
+PAG-1159,24/11/2026,Cliente 019,Venta en tienda,434.74
+PAG-1160,25/11/2026,Cliente 051,Venta en tienda,348.92
+PAG-1161,25/11/2026,Cliente 016,Pedido web,200.10
+PAG-1162,26/11/2026,Cliente 046,Servicio mensual,693.32
+PAG-1163,26/11/2026,Cliente 006,Venta mayorista,269.38
+PAG-1164,27/11/2026,Cliente 060,Pedido web,43.21
+PAG-1165,27/11/2026,Cliente 028,Servicio mensual,664.57
+PAG-1166,28/11/2026,Cliente 017,Pedido web,612.46
+PAG-1167,28/11/2026,Cliente 025,Servicio mensual,70.29
+PAG-1168,29/11/2026,Cliente 053,Suscripción,69.62
